@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    background-color: rgb(21, 81, 133);
+}
+
+
+#main-div{
+    width: 50%;
+    height: fit-content;
+    margin-left: 250px;
+    margin-top: 150px;
+    background-color: rgb(43, 121, 190);
+    border-radius: 15px;
+    padding: 20px;
+    padding-bottom: 50px;
+    box-shadow: 0px 10px 20px  rgb(0, 0, 0, 0.7) ;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#main-div h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+
+}
+
+.list-in{
+ padding: 5px;
+ display: flex;
+ justify-content: space-between;
+ margin-top: 10px;
+}
+
+
+
+#input{
+    border: none;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px  rgb(12, 81, 141);
+    padding-left: 10px;
+    font-weight: bold;
+}
+
+.button{
+    width: 70px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 0, 0, 0.778);
+    backdrop-filter: blur(2px);
+    font-weight: bold;
+    font-family: sans-serif;
+    box-shadow: 5px 5px 15px  rgb(12, 81, 102)
+}
+
+.button:hover{
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: .5s;
+    transition-timing-function: ease-out;
+    scale: 1.05;
+}
+#add{
+    background-color: rgb(3, 197, 16);
+}
+
+#clear-btn{
+    background-color: rgb(109, 106, 101);
+}
+
+
+
+.checkbox{
+    height: 20px;
+    width: 20px;
+    border: none;
+    display: none;
+
+}
+
+.custom-checkbox{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.checkmark{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #3498db;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+}
+
+.custom-checkbox input:checked + .checkmark {
+    background-color: #27ae60; 
+    border-color: #27ae60;
+}
+
+.custom-checkbox input:checked + .checkmark::after {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 3px;
+    width: 5px;
+    height: 10px;
+    border: solid white; 
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+}
+
+#ul{
+   list-style-type: none;
+}
+
+.li{
+ margin: 20px;
+ padding: 5px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background-color: rgb(12, 94, 166);
+ height: 28px;
+ border-radius: 5px;
+ box-shadow: 5px 5px 15px  rgb(8, 53, 93)
+
+}
+
+.li:hover{
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: 0.5s;
+    opacity: 0.8;
+    transform: translateY(-1px);
+}
